@@ -1,0 +1,6 @@
+restaurant_id,name,cuisine,avg_cost_for_two,is_partnered
+R001,H2 Canteen,Fast Food,350,True
+R002,Aroma Dhaba,North Indian,600,True
+R003,RollsKing,Mughlai,400,False
+R004,Wok This Way,Indo-Chinese,750,True
+R005,Burger Cartel,Fast Food,500,False
